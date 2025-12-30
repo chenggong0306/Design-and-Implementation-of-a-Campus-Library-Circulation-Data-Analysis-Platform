@@ -1,0 +1,30 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.logo {
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: 48px;
+}
+
+.nav-menu {
+  flex: 1;
+}
+
+.app-content {
+  min-height: calc(100vh - 134px);
+}
+
+.app-footer {
+  text-align: center;
+  background: #001529;
+  color: rgba(255, 255, 255, 0.65);
+}

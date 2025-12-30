@@ -1,0 +1,319 @@
+.product-detail-page {
+  padding: 24px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ec 100%);
+  min-height: calc(100vh - 64px - 70px);
+}
+
+.product-detail-page .back-btn {
+  margin-bottom: 20px;
+  border-radius: 20px;
+  padding: 4px 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.product-detail-page .back-btn:hover {
+  transform: translateX(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.product-detail-page .loading,
+.product-detail-page .not-found {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+  gap: 16px;
+}
+
+.product-detail-page .detail-card {
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: none;
+  overflow: hidden;
+}
+
+.product-detail-page .detail-card .ant-card-body {
+  padding: 32px;
+}
+
+.product-detail-page .detail-card .ant-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* 图片区域 */
+.product-detail-page .product-image-section {
+  position: sticky;
+  top: 80px;
+}
+
+.product-detail-page .main-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.04);
+  min-height: 350px;
+}
+
+.product-detail-page .main-image .ant-image {
+  max-width: 100%;
+}
+
+.product-detail-page .main-image .ant-image img {
+  max-height: 320px;
+  object-fit: contain;
+}
+
+/* 缩略图列表 */
+.product-detail-page .thumbnail-list {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.product-detail-page .thumbnail {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.product-detail-page .thumbnail:hover {
+  border-color: #1890ff;
+}
+
+.product-detail-page .thumbnail.active {
+  border-color: #1890ff;
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.3);
+}
+
+.product-detail-page .thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-detail-page .product-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+  border-radius: 12px;
+  padding: 24px;
+  position: sticky;
+  top: 80px;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.04);
+  min-height: 380px;
+}
+
+.product-detail-page .product-image img {
+  max-width: 100%;
+  max-height: 350px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.product-detail-page .product-image:hover img {
+  transform: scale(1.05);
+}
+
+/* 使用更具体的选择器覆盖商品列表页的样式 */
+.product-detail-page .product-info {
+  display: block;
+  padding: 0 0 0 16px;
+  color: inherit;
+  font-size: inherit;
+}
+
+.product-detail-page .product-info .product-title {
+  font-size: 22px;
+  color: #1a1a2e;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  height: auto;
+  overflow: visible;
+  display: block;
+  -webkit-line-clamp: unset;
+  -webkit-box-orient: unset;
+  text-overflow: unset;
+}
+
+.product-detail-page .price-section {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%);
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border-left: 4px solid #f5222d;
+}
+
+.product-detail-page .current-price {
+  font-size: 32px;
+  color: #f5222d;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(245, 34, 45, 0.1);
+}
+
+.product-detail-page .original-price {
+  font-size: 16px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.product-detail-page .product-desc {
+  margin-bottom: 20px;
+  background: #fafbfc;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.product-detail-page .product-desc .ant-descriptions-item-label {
+  color: #666;
+  width: 100px;
+  font-weight: 500;
+}
+
+.product-detail-page .product-desc .ant-descriptions-item-content {
+  color: #333;
+}
+
+.product-detail-page .action-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.product-detail-page .action-buttons .ant-btn {
+  min-width: 120px;
+  height: 44px;
+  border-radius: 22px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.product-detail-page .action-buttons .ant-btn-primary {
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.3);
+}
+
+.product-detail-page .action-buttons .ant-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(24, 144, 255, 0.4);
+}
+
+.product-detail-page .action-buttons .ant-btn-dangerous {
+  box-shadow: 0 4px 12px rgba(255, 77, 79, 0.3);
+}
+
+.product-detail-page .action-buttons .ant-btn-dangerous:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 77, 79, 0.4);
+}
+
+.product-detail-page .action-buttons .ant-btn-default:hover {
+  transform: translateY(-2px);
+  border-color: #1890ff;
+  color: #1890ff;
+}
+
+@media (max-width: 768px) {
+  .product-detail-page {
+    padding: 16px;
+  }
+
+  .product-detail-page .detail-card .ant-card-body {
+    padding: 20px;
+  }
+
+  .product-detail-page .product-image {
+    position: static;
+    margin-bottom: 20px;
+    min-height: 280px;
+  }
+
+  .product-detail-page .product-image img {
+    max-height: 260px;
+  }
+
+  .product-detail-page .product-info {
+    padding: 0;
+  }
+
+  .product-detail-page .product-info .product-title {
+    font-size: 18px;
+  }
+
+  .product-detail-page .current-price {
+    font-size: 26px;
+  }
+
+  .product-detail-page .action-buttons {
+    justify-content: center;
+  }
+
+  .product-detail-page .action-buttons .ant-btn {
+    flex: 1;
+    min-width: 100px;
+  }
+}
+
+/* 规格参数和评论卡片 */
+.product-detail-page .detail-tabs-card {
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: none;
+}
+
+.product-detail-page .detail-tabs-card .ant-tabs-nav {
+  margin-bottom: 16px;
+}
+
+.product-detail-page .detail-tabs-card .ant-tabs-tab {
+  font-size: 15px;
+  padding: 12px 20px;
+}
+
+.product-detail-page .no-data {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+  font-size: 14px;
+}
+
+/* 规格参数表格 */
+.product-detail-page .ant-table {
+  font-size: 14px;
+}
+
+.product-detail-page .ant-table-thead > tr > th {
+  background: #fafbfc;
+  font-weight: 600;
+}
+
+/* 评论列表 */
+.product-detail-page .ant-list-item {
+  padding: 16px 0;
+}
+
+.product-detail-page .ant-list-item-meta-description {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+}
+

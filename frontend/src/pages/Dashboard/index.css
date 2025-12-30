@@ -1,0 +1,45 @@
+.dashboard {
+  padding: 24px;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  min-height: 100vh;
+}
+
+.dashboard-title {
+  text-align: center;
+  color: #fff;
+  font-size: 32px;
+  margin-bottom: 24px;
+  text-shadow: 0 0 10px rgba(24, 144, 255, 0.5);
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #1a1a2e;
+}
+
+.stats-row {
+  margin-bottom: 24px;
+}
+
+.stats-row .ant-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+}
+
+.stats-row .ant-statistic-title {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.charts-row {
+  margin-bottom: 24px;
+}
+
+.charts-row .ant-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 8px;
+}
+
